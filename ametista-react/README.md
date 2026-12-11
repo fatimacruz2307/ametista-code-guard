@@ -7,6 +7,9 @@ Ferramenta de apoio à revisão de código seguro para JavaScript e Node.js, fei
 Requer Node.js 18 ou mais recente.
 
 ```bash
+cd ametista-code-guard
+cd ametista-react
+
 npm install
 npm run dev          # abre em http://localhost:5173
 ```
